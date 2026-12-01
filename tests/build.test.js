@@ -105,8 +105,8 @@ Not published yet.
     await access(join(fixture, "_site", "assets", "nina-mattamana.jpg"));
     const interviews = await readFile(join(fixture, "_site", "interviews", "index.html"), "utf8");
     assert.match(interviews, /src="https:\/\/www\.youtube-nocookie\.com\/embed\/H-fMqtWciQ0"/u);
-    assert.match(interviews, /title="Interview with Andy, Princton Graduate and Startup Founder"/u);
-    assert.match(interviews, /<figcaption>Interview with Andy, Princton Graduate and Startup Founder<\/figcaption>/u);
+    assert.match(interviews, /title="Interview with Andy, Princeton Graduate and Startup Founder"/u);
+    assert.match(interviews, /<figcaption>Interview with Andy, Princeton Graduate and Startup Founder<\/figcaption>/u);
     assert.ok(!interviews.includes("No interviews have been published yet."));
     assert.ok(sitemap.includes("https://www.money-minute.com/interviews/"));
     assert.match(home, /href="https:\/\/www\.instagram\.com\/money\._minute\/"/u);
