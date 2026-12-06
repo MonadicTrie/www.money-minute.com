@@ -2,7 +2,7 @@
 title: "Managing Your Finances in College: Advice from Andy"
 description: "Interview with Princeton Graduate and Startup Founder: Andy Zhang"
 author: Nano Nguyen
-date: 2026-11-30
+date: 2026-12-06
 category: Interview
 ---
 Managing personal finances in college can be challenging, especially when students come in with significant debt and when they are first learning to balance their expenses and income. However, according to Andy, as you get further through college, managing your money gets easier. 
