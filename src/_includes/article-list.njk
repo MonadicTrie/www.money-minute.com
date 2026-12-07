@@ -1,5 +1,5 @@
 <div class="post-grid">
-  {% for post in collections.posts %}
+  {% for post in posts %}
   <article class="post-card">
     {% if post.data.cover %}<img src="{{ post.data.cover | escape }}" alt="{{ post.data.cover_alt | escape }}" width="600" loading="lazy" decoding="async">{% endif %}
     <div class="card-content">

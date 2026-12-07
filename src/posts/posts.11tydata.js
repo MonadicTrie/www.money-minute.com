@@ -1,7 +1,10 @@
 export default {
   layout: "post.njk",
   eleventyComputed: {
-    permalink: (data) =>
-      new Date(data.date) > new Date() ? false : `/articles/${data.page.fileSlug}/`,
+    permalink: (data) => {
+      if (new Date(data.date) > new Date()) return false;
+      const section = data.category === "Interview" ? "interviews" : "articles";
+      return `/${section}/${data.page.fileSlug}/`;
+    },
   },
 };

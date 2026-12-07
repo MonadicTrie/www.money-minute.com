@@ -24,8 +24,14 @@ export default function (eleventyConfig) {
     }).format(new Date(date)),
   );
   eleventyConfig.addFilter("absoluteUrl", (path, origin) => new URL(path, `${origin}/`).href);
-  eleventyConfig.addCollection("posts", (collection) =>
-    publishedPosts(collection.getFilteredByGlob("src/posts/*.md")),
+  const getPublishedPosts = (collection) =>
+    publishedPosts(collection.getFilteredByGlob("src/posts/*.md"));
+  eleventyConfig.addCollection("posts", getPublishedPosts);
+  eleventyConfig.addCollection("articles", (collection) =>
+    getPublishedPosts(collection).filter((post) => post.data.category !== "Interview"),
+  );
+  eleventyConfig.addCollection("interviews", (collection) =>
+    getPublishedPosts(collection).filter((post) => post.data.category === "Interview"),
   );
   return {
     dir: { input: "src", output: "_site", includes: "_includes", data: "_data" },

@@ -1,0 +1,20 @@
+---
+pagination:
+  data: collections.interviews
+  size: 1
+  alias: interview
+permalink: "/articles/{{ interview.fileSlug }}/index.html"
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="refresh" content="0; url={{ interview.url | escape }}">
+    <link rel="canonical" href="{{ interview.url | escape }}">
+    <title>Interview moved</title>
+  </head>
+  <body>
+    <p>This interview has moved. <a href="{{ interview.url | escape }}">Read it here</a>.</p>
+  </body>
+</html>

@@ -15,3 +15,8 @@ description: Interviews with people about money and financial decisions.
   </div>
   <figcaption>Interview with Andy, Princeton Graduate and Startup Founder</figcaption>
 </figure>
+{% set posts = collections.interviews %}
+<section class="posts-section" aria-labelledby="interview-articles-heading">
+  <div class="section-heading"><h2 id="interview-articles-heading">Interview articles</h2><span>{{ posts.length }} {% if posts.length == 1 %}interview{% else %}interviews{% endif %}</span></div>
+  {% include "article-list.njk" %}
+</section>
