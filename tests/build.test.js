@@ -61,7 +61,7 @@ Not published yet.
     assert.match(articlesPage, /href="\/articles\/published\/"/u);
     assert.ok(!articlesPage.includes("Managing Your Finances in College: Advice from Andy"));
     assert.ok(!home.includes("Managing Your Finances in College: Advice from Andy"));
-    const andySlug = "2026-11-30-managing-your-finances-in-college-advice-from-andy";
+    const andySlug = "managing-your-finances-in-college-advice-from-andy";
     const andyInterview = await readFile(join(fixture, "_site", "interviews", andySlug, "index.html"), "utf8");
     assert.match(andyInterview, /<h1>Managing Your Finances in College: Advice from Andy<\/h1>/u);
     assert.match(andyInterview, /I was an RA for my last two years of college/u);
