@@ -1,6 +1,6 @@
 ---
-title: Impulse buying
-description: Interview with Hadley, a High School Student
+title: Impulse Buying
+description: "Interview with a High School Student: Hadley Dehoff"
 author: Nina Mattamana
 date: 2026-12-07
 ---
