@@ -1,8 +1,9 @@
 ---
-title: Impulse Buying
+title: "Impulse Buying: Experience from Hadley"
 description: "Interview with a High School Student: Hadley Dehoff"
 author: Nina Mattamana
 date: 2026-12-07
+category: Interview
 ---
 In this Mic’d up Monday video, we asked Hadley, a student on campus, about her recent Black Friday purchases to determine if they were impulse buys or not!
 
