@@ -2,7 +2,7 @@
 title: Credit vs Debit
 description: Do you actually know the difference between a debit card and a
   credit card? A lot of people use both and couldn't really explain it. 
-author: Nina
+author: Nina Mattamana
 date: 2027-01-01
 ---
 Do you actually know the difference between a debit card and a credit card? A lot of people use both and couldn't really explain it. 
