@@ -1,5 +1,5 @@
 ---
-title: "Impulse Buying: Experience from Hadley"
+title: "Impulse Buying: Experience from Hadley [Mic'd Up Monday Episode 2]"
 description: "Interview with a High School Student: Hadley Dehoff"
 author: Nina Mattamana
 date: 2026-12-07
