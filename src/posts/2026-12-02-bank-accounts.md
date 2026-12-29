@@ -1,5 +1,5 @@
 ---
-title: Bank Accounts
+title: Bank Accounts [Finlit Friday Episode 1]
 description: "Different types of bank accounts and what they are used for "
 author: Anya Kapoor
 date: 2026-12-02
