@@ -1,5 +1,6 @@
 ---
-title: "The 48-Hour Rule: How to Keep Your Holiday Money From Disappearing"
+title: "The 48-Hour Rule: How to Keep Your Holiday Money From Disappearing
+  [Finlit Friday Episode 4]"
 description: "Got money for the holidays? Try the 48-hour rule before it disappears. "
 author: Anya Kapoor
 date: 2026-12-25
