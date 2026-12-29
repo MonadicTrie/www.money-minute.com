@@ -1,5 +1,6 @@
 ---
-title: "Managing Your Finances in College: Advice from Andy"
+title: "Managing Your Finances in College: Advice from Andy [Mic'd Up Monday
+  Episode 1]"
 description: "Interview with Princeton Graduate and Startup Founder: Andy Zhang"
 author: Nano Nguyen
 date: 2026-12-06
